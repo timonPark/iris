@@ -44,7 +44,7 @@ Hermes와 연관성이 높은 캐릭터로 정한 이름입니다. Iris는 그�
 - [`docs/PROJECT_SPEC.md`](docs/PROJECT_SPEC.md): 프로젝트 기획 정리
 - [`ssot/GLOSSARY.md`](ssot/GLOSSARY.md): 용어집. 모든 프로젝트가 이 용어를 씁니다.
 - [`ssot/adr/`](ssot/adr/): 결정 기록
-- `docs/api/openapi.yaml`: API 규격 (작성 예정, 이슈 #8)
+- `docs/api/openapi.yaml`: API 규격
 - [`CLAUDE.md`](CLAUDE.md): 작업 절차와 규칙
 
 ## 작업 관리
